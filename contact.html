@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contact | Isha Dental Clinic</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="stylesheet" href="pages.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&family=Playfair+Display:wght@700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+  <canvas id="bg-canvas"></canvas>
+  <div class="particles" id="particles"></div>
+
+  <nav id="navbar">
+    <div class="nav-logo">
+      <span class="logo-icon"><i class="fas fa-tooth"></i></span>
+      <span>Isha <strong>Dental Clinic</strong></span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="reviews.html">Reviews</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="contact.html" class="active">Contact</a></li>
+    </ul>
+    <a href="appointment.html" class="nav-cta"><i class="fas fa-calendar-plus"></i> Book Now</a>
+    <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="page-hero">
+    <div class="page-hero-content reveal">
+      <span class="section-tag">Find Us</span>
+      <h1>Get In <span class="gradient-text">Touch</span></h1>
+      <p>We are located in Bandlaguda Jagir, Hyderabad. Walk-ins welcome.</p>
+    </div>
+  </section>
+
+  <!-- Info Cards -->
+  <section class="contact-page-section">
+    <div class="contact-grid">
+      <div class="contact-card reveal" style="--delay:0.1s">
+        <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+        <h4>Address</h4>
+        <p>3-55, Kismatpur Rd, behind Mega Medical Mart,<br/>Velly View Enclave, Bandlaguda Jagir,<br/>Hyderabad, Telangana 500086</p>
+      </div>
+      <div class="contact-card reveal" style="--delay:0.2s">
+        <div class="contact-icon"><i class="fab fa-whatsapp"></i></div>
+        <h4>Phone / WhatsApp</h4>
+        <p><a href="https://wa.me/918985060800" target="_blank">+91 89850 60800</a></p>
+      </div>
+      <div class="contact-card reveal" style="--delay:0.3s">
+        <div class="contact-icon"><i class="fas fa-clock"></i></div>
+        <h4>Working Hours</h4>
+        <p>Mon &ndash; Sat: 10am &ndash; 9pm<br/>Sunday: 10:30am &ndash; 1pm</p>
+      </div>
+    </div>
+
+    <!-- Map -->
+    <div class="map-wrap reveal">
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3806.5!2d78.3894987!3d17.3526873!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bcb97505fb23b21%3A0x8f7e4c9db319661!2zSXNoYSBEZW50YWwgRGlhcmllcw!5e0!3m2!1sen!2sin!4v1703123456789" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+
+    <!-- Contact Form -->
+    <div class="contact-form-wrap reveal">
+      <div class="section-header" style="margin-bottom:2rem;">
+        <span class="section-tag">Send a Message</span>
+        <h2>Book an <span class="gradient-text">Appointment</span></h2>
+      </div>
+      <form class="contact-form" onsubmit="handleForm(event)">
+        <div class="form-row">
+          <div class="form-group">
+            <label>Full Name</label>
+            <input type="text" id="contact-name" placeholder="Your name" required/>
+          </div>
+          <div class="form-group">
+            <label>Phone Number</label>
+            <input type="tel" id="contact-phone" placeholder="Your phone number" required/>
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Service Needed</label>
+          <select id="contact-service" required>
+            <option value="" disabled selected>Select a service</option>
+            <option>Root Canal Treatment</option>
+            <option>Teeth Whitening</option>
+            <option>Dental Implants</option>
+            <option>Orthodontics</option>
+            <option>Laser Gum Therapy</option>
+            <option>Preventive Care</option>
+            <option>Pediatric Dentistry</option>
+            <option>General Checkup</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Message (Optional)</label>
+          <textarea id="contact-message" placeholder="Any specific concerns or questions..." rows="4"></textarea>
+        </div>
+        <button type="submit" class="btn-primary" style="width:100%;justify-content:center;">
+          <i class="fas fa-paper-plane"></i> Send Message
+        </button>
+        <div class="form-success" id="form-success">
+          <i class="fas fa-check-circle"></i> Message sent! We will call you shortly.
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-logo"><i class="fas fa-tooth"></i> Isha Dental Clinic</div>
+      <p>&copy; 2025 Isha Dental Clinic &middot; Dr. Sindhu &middot; Hyderabad</p>
+      <div class="footer-links">
+        <a href="https://wa.me/918985060800" target="_blank"><i class="fab fa-whatsapp"></i></a>
+        <a href="contact.html"><i class="fas fa-map-marker-alt"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <link rel="stylesheet" href="chatbot.css"/>
+
+  <div class="chatbot-bubble" id="chatbot-bubble" onclick="toggleChat()">
+    <i class="fas fa-comment-dots" id="chat-open-icon"></i>
+    <span class="chat-bubble-label">Chat with us</span>
+    <i class="fas fa-times" id="chat-close-icon"></i>
+    <span class="chat-notif hidden">1</span>
+  </div>
+  <div class="chatbot-window" id="chatbot-window">
+    <div class="chat-header">
+      <div class="chat-header-left">
+        <div class="chat-avatar">
+          <img src="photos/doctor sindhu.jpg" alt="Dr. Sindhu" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';"/>
+          <div class="chat-avatar-fallback"><i class="fas fa-user-md"></i></div>
+        </div>
+        <div>
+          <strong>Isha Dental Assistant</strong>
+          <span><span class="online-dot"></span> Online now</span>
+        </div>
+      </div>
+      <div style="display:flex;align-items:center;gap:0.5rem;">
+        <button class="chat-voice-btn" id="voice-btn" title="Voice Assistant" onclick="toggleVoice()"><i class="fas fa-microphone"></i></button>
+        <button class="chat-close-btn" onclick="toggleChat()"><i class="fas fa-times"></i></button>
+      </div>
+    </div>
+    <div class="voice-wave" id="voice-wave">
+      <span></span><span></span><span></span><span></span><span></span>
+      <span class="voice-wave-label">Listening...</span>
+    </div>
+    <div class="chat-messages" id="chat-messages"></div>
+    <div class="chat-text-row" id="chat-text-row">
+      <input type="text" id="chat-text-input" placeholder="Type your message..." autocomplete="off"/>
+      <button onclick="submitTextInput()"><i class="fas fa-paper-plane"></i></button>
+    </div>
+    <div class="chat-input-row" id="chat-input-row">
+      <input type="tel" id="chat-phone-input" placeholder="Enter your 10-digit number..." maxlength="10"/>
+      <button class="chat-voice-btn" id="voice-phone-btn" title="Speak your number" onclick="toggleVoicePhone()"><i class="fas fa-microphone"></i></button>
+      <button onclick="submitPhone()"><i class="fas fa-paper-plane"></i></button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+  <script src="chatbot.js"></script>
+  <script>
+    function handleForm(e) {
+      e.preventDefault();
+      const name    = document.getElementById('contact-name').value.trim();
+      const phone   = document.getElementById('contact-phone').value.trim();
+      const service = document.getElementById('contact-service').value;
+      const message = document.getElementById('contact-message').value.trim();
+
+      let text = `*New Appointment Request*%0A`;
+      text += `-----------------------------%0A`;
+      text += `*Name:* ${name}%0A`;
+      text += `*Phone:* ${phone}%0A`;
+      text += `*Service:* ${service}%0A`;
+      if (message) text += `*Message:* ${message}%0A`;
+      text += `-----------------------------%0A`;
+      text += `_Sent from Isha Dental Clinic website_`;
+
+      window.open(`https://wa.me/918985060800?text=${text}`, '_blank');
+
+      document.getElementById('form-success').style.display = 'flex';
+      e.target.reset();
+    }
+  </script>
+</body>
+</html>

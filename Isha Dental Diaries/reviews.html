@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Reviews | Isha Dental Diaries</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="stylesheet" href="pages.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&family=Playfair+Display:wght@700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <link rel="stylesheet" href="chatbot.css"/>
+</head>
+<body>
+  <canvas id="bg-canvas"></canvas>
+  <div class="particles" id="particles"></div>
+
+  <nav id="navbar">
+    <div class="nav-logo">
+      <span class="logo-icon"><i class="fas fa-tooth"></i></span>
+      <span>Isha <strong>Dental Diaries</strong></span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="reviews.html" class="active">Reviews</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <a href="appointment.html" class="nav-cta"><i class="fas fa-calendar-plus"></i> Book Now</a>
+    <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="page-hero">
+    <div class="page-hero-content reveal">
+      <span class="section-tag">Patient Stories</span>
+      <h1>What People <span class="gradient-text">Say</span></h1>
+      <p>Real reviews from real patients who trust Isha Dental Diaries.</p>
+    </div>
+    <!-- Rating Summary -->
+    <div class="rating-summary reveal">
+      <div class="rating-big">
+        <span class="rating-num">5.0</span>
+        <div class="rating-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <span class="rating-count">41 Google Reviews</span>
+      </div>
+      <div class="rating-bars">
+        <div class="bar-row"><span>5 &#9733;</span><div class="bar-track"><div class="bar-fill" style="width:100%"></div></div><span>100%</span></div>
+        <div class="bar-row"><span>4 &#9733;</span><div class="bar-track"><div class="bar-fill" style="width:0%"></div></div><span>0%</span></div>
+        <div class="bar-row"><span>3 &#9733;</span><div class="bar-track"><div class="bar-fill" style="width:0%"></div></div><span>0%</span></div>
+        <div class="bar-row"><span>2 &#9733;</span><div class="bar-track"><div class="bar-fill" style="width:0%"></div></div><span>0%</span></div>
+        <div class="bar-row"><span>1 &#9733;</span><div class="bar-track"><div class="bar-fill" style="width:0%"></div></div><span>0%</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Scrolling Banner -->
+  <div class="reviews-track-wrap">
+    <div class="reviews-track">
+      <div class="review-card"><div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p>"Excellent dental care by Dr. Sindhu! Gentle, professional, and attentive."</p><div class="reviewer"><i class="fas fa-user-circle"></i> Datti Padma</div></div>
+      <div class="review-card"><div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p>"The clinic feels modern, welcoming, and professional. Excellent hygiene standards."</p><div class="reviewer"><i class="fas fa-user-circle"></i> Sreedhar Reddy Nalla</div></div>
+      <div class="review-card"><div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p>"Dr. Sindhu examined my condition thoroughly and completed treatment within a week."</p><div class="reviewer"><i class="fas fa-user-circle"></i> Satish Kumar</div></div>
+      <div class="review-card"><div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p>"The ambience is calm and welcoming, with comfortable seating and friendly staff."</p><div class="reviewer"><i class="fas fa-user-circle"></i> Happy Patient</div></div>
+      <div class="review-card"><div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p>"Highly recommended for anyone looking for quality dental care."</p><div class="reviewer"><i class="fas fa-user-circle"></i> Local Guide</div></div>
+      <div class="review-card"><div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p>"My father received laser gum therapy from Dr. Sindhu. Outstanding results!"</p><div class="reviewer"><i class="fas fa-user-circle"></i> Google Review</div></div>
+      <div class="review-card"><div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p>"Excellent dental care by Dr. Sindhu! Gentle, professional, and attentive."</p><div class="reviewer"><i class="fas fa-user-circle"></i> Datti Padma</div></div>
+      <div class="review-card"><div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p>"The clinic feels modern, welcoming, and professional. Excellent hygiene standards."</p><div class="reviewer"><i class="fas fa-user-circle"></i> Sreedhar Reddy Nalla</div></div>
+    </div>
+  </div>
+
+  <!-- Full Reviews Grid -->
+  <section class="reviews-full">
+    <div class="section-header reveal">
+      <span class="section-tag">All Reviews</span>
+      <h2>Patient <span class="gradient-text">Experiences</span></h2>
+    </div>
+    <div class="reviews-grid">
+      <div class="review-full-card reveal" style="--delay:0.1s">
+        <div class="rfc-top">
+          <div class="rfc-avatar">SK</div>
+          <div><strong>Satish Kumar</strong><span>7 reviews &middot; 1 photo</span></div>
+          <div class="rfc-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        </div>
+        <p>"I recently visited Isha Dental Care for a root canal treatment and tooth replacement. Dr. Sindhu examined my condition thoroughly and completed the entire treatment within a week. Highly satisfied with the results."</p>
+        <span class="rfc-date">1 month ago</span>
+      </div>
+      <div class="review-full-card reveal" style="--delay:0.2s">
+        <div class="rfc-top">
+          <div class="rfc-avatar">SR</div>
+          <div><strong>Sreedhar Reddy Nalla</strong><span>Local Guide &middot; 7 reviews</span></div>
+          <div class="rfc-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        </div>
+        <p>"Had a wonderful experience at Isha Dental Diaries with Dr. Sindhu. She explained every procedure clearly, ensured complete comfort, and maintained excellent hygiene standards. The clinic feels modern, welcoming, and professional."</p>
+        <span class="rfc-date">2 months ago</span>
+      </div>
+      <div class="review-full-card reveal" style="--delay:0.3s">
+        <div class="rfc-top">
+          <div class="rfc-avatar">DP</div>
+          <div><strong>Datti Padma</strong><span>Google Review</span></div>
+          <div class="rfc-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        </div>
+        <p>"Excellent dental care by Dr. Sindhu! Gentle, professional, and attentive. The clinic is clean and modern. Highly recommend for painless treatment and great results."</p>
+        <span class="rfc-date">1 month ago</span>
+      </div>
+      <div class="review-full-card reveal" style="--delay:0.1s">
+        <div class="rfc-top">
+          <div class="rfc-avatar">HP</div>
+          <div><strong>Happy Patient</strong><span>Google Review</span></div>
+          <div class="rfc-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        </div>
+        <p>"The ambience is calm and welcoming, with comfortable seating and friendly staff. Dr. Sindhu is very knowledgeable and takes time to explain everything. Highly recommended!"</p>
+        <span class="rfc-date">3 weeks ago</span>
+      </div>
+      <div class="review-full-card reveal" style="--delay:0.2s">
+        <div class="rfc-top">
+          <div class="rfc-avatar">LG</div>
+          <div><strong>Local Guide</strong><span>Google Review</span></div>
+          <div class="rfc-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        </div>
+        <p>"Highly recommended for anyone looking for quality dental care. Dr. Sindhu is thorough, gentle, and uses the latest equipment. The clinic is spotlessly clean."</p>
+        <span class="rfc-date">18 days ago</span>
+      </div>
+      <div class="review-full-card reveal" style="--delay:0.3s">
+        <div class="rfc-top">
+          <div class="rfc-avatar">GR</div>
+          <div><strong>Google Review</strong><span>Verified Patient</span></div>
+          <div class="rfc-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        </div>
+        <p>"My father received laser gum therapy from Dr. Sindhu. The results were outstanding and the procedure was completely comfortable. We are very happy with the care provided."</p>
+        <span class="rfc-date">2 months ago</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="page-cta reveal">
+    <h2>Join Our <span class="gradient-text">Happy Patients</span></h2>
+    <p>Experience the care that has earned us 41 five-star reviews.</p>
+    <div class="hero-btns" style="justify-content:center;">
+      <a href="appointment.html" class="btn-primary"><i class="fas fa-calendar-plus"></i> Book Appointment</a>
+      <a href="services.html" class="btn-outline">View Services</a>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-logo"><i class="fas fa-tooth"></i> Isha Dental Diaries</div>
+      <p>&copy; 2025 Isha Dental Diaries &middot; Dr. Sindhu &middot; Hyderabad</p>
+      <div class="footer-links">
+        <a href="https://wa.me/918985060800" target="_blank"><i class="fab fa-whatsapp"></i></a>
+        <a href="contact.html"><i class="fas fa-map-marker-alt"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="script.js"></script>
+  <div class="chatbot-bubble" id="chatbot-bubble" onclick="toggleChat()"><i class="fas fa-comment-dots" id="chat-open-icon"></i><span class="chat-bubble-label">Chat with us</span><i class="fas fa-times" id="chat-close-icon"></i><span class="chat-notif hidden">1</span></div>
+  <div class="chatbot-window" id="chatbot-window"><div class="chat-header"><div class="chat-header-left"><div class="chat-avatar"><img src="photos/doctor.jpg" alt="Dr. Sindhu" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';"/><div class="chat-avatar-fallback"><i class="fas fa-user-md"></i></div></div><div><strong>Isha Dental Assistant</strong><span><span class="online-dot"></span> Online now</span></div></div><div style="display:flex;align-items:center;gap:0.5rem;"><button class="chat-voice-btn" id="voice-btn" title="Voice Assistant" onclick="toggleVoice()"><i class="fas fa-microphone"></i></button><button class="chat-close-btn" onclick="toggleChat()"><i class="fas fa-times"></i></button></div></div><div class="voice-wave" id="voice-wave"><span></span><span></span><span></span><span></span><span></span><span class="voice-wave-label">Listening...</span></div><div class="chat-messages" id="chat-messages"></div><div class="chat-text-row" id="chat-text-row"><input type="text" id="chat-text-input" placeholder="Type your message..." autocomplete="off"/><button onclick="submitTextInput()"><i class="fas fa-paper-plane"></i></button></div><div class="chat-input-row" id="chat-input-row"><input type="tel" id="chat-phone-input" placeholder="Enter your 10-digit number..." maxlength="10"/><button class="chat-voice-btn" id="voice-phone-btn" title="Speak your number" onclick="toggleVoicePhone()"><i class="fas fa-microphone"></i></button><button onclick="submitPhone()"><i class="fas fa-paper-plane"></i></button></div></div>
+  <script src="chatbot.js"></script>
+</body>
+</html>

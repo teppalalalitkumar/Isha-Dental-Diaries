@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Services & Prices | Isha Dental Clinic</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="stylesheet" href="services.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&family=Playfair+Display:wght@700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <link rel="stylesheet" href="chatbot.css"/>
+</head>
+<body>
+
+  <canvas id="bg-canvas"></canvas>
+
+  <nav id="navbar">
+    <div class="nav-logo">
+      <span class="logo-icon"><i class="fas fa-tooth"></i></span>
+      <span>Isha <strong>Dental Clinic</strong></span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="services.html" class="active">Services</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="reviews.html">Reviews</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <a href="appointment.html" class="nav-cta"><i class="fas fa-calendar-plus"></i> Book Now</a>
+    <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+  </nav>
+
+  <!-- Page Hero -->
+  <section class="svc-hero">
+    <div class="svc-hero-content reveal">
+      <span class="section-tag">Transparent Pricing</span>
+      <h1>Our <span class="gradient-text">Services</span> &amp; Prices</h1>
+      <p>Quality dental care at fair, transparent prices. No hidden charges.</p>
+    </div>
+    <div class="svc-hero-pills reveal">
+      <a href="#rct" class="pill"><i class="fas fa-tooth"></i> RCT</a>
+      <a href="#whitening" class="pill"><i class="fas fa-smile"></i> Whitening</a>
+      <a href="#implants" class="pill"><i class="fas fa-teeth"></i> Implants</a>
+      <a href="#ortho" class="pill"><i class="fas fa-teeth-open"></i> Orthodontics</a>
+      <a href="#laser" class="pill"><i class="fas fa-wave-square"></i> Laser</a>
+      <a href="#preventive" class="pill"><i class="fas fa-shield-alt"></i> Preventive</a>
+      <a href="#pediatric" class="pill"><i class="fas fa-child"></i> Pediatric</a>
+    </div>
+  </section>
+
+  <div class="particles" id="particles"></div>
+
+  <!-- ── 1. Root Canal Treatment ── -->
+  <section class="svc-section" id="rct">
+    <div class="svc-label reveal"><i class="fas fa-tooth"></i> Root Canal Treatment</div>
+    <div class="svc-layout reveal">
+      <div class="svc-info">
+        <h2>Root Canal <span class="gradient-text">Treatment</span></h2>
+        <p>Pain-free RCT with advanced rotary endodontics for lasting relief. We use single-visit RCT technology to save your natural tooth with minimal discomfort.</p>
+        <ul class="svc-features">
+          <li><i class="fas fa-check-circle"></i> Single-visit procedure available</li>
+          <li><i class="fas fa-check-circle"></i> Rotary endodontics — faster &amp; painless</li>
+          <li><i class="fas fa-check-circle"></i> Digital X-ray guided treatment</li>
+          <li><i class="fas fa-check-circle"></i> Post-treatment crown placement</li>
+        </ul>
+      </div>
+      <div class="price-table">
+        <div class="price-table-header"><i class="fas fa-tooth"></i> RCT Pricing</div>
+        <div class="price-row"><span>Front Tooth (Anterior)</span><span class="price">₹2,500 – ₹4,000</span></div>
+        <div class="price-row"><span>Premolar</span><span class="price">₹3,500 – ₹5,000</span></div>
+        <div class="price-row"><span>Molar</span><span class="price">₹4,500 – ₹7,000</span></div>
+        <div class="price-row"><span>Re-treatment (RCT)</span><span class="price">₹5,000 – ₹8,000</span></div>
+        <div class="price-row highlight"><span>RCT + Crown (Package)</span><span class="price">₹7,000 – ₹12,000</span></div>
+        <div class="price-note"><i class="fas fa-info-circle"></i> Prices vary by tooth complexity. Consultation included.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── 2. Teeth Whitening ── -->
+  <section class="svc-section alt" id="whitening">
+    <div class="svc-label reveal"><i class="fas fa-smile"></i> Teeth Whitening</div>
+    <div class="svc-layout reverse reveal">
+      <div class="svc-info">
+        <h2>Teeth <span class="gradient-text">Whitening</span></h2>
+        <p>Professional whitening for a brighter, confident smile. Our in-clinic treatments deliver results up to 8 shades whiter in a single session.</p>
+        <ul class="svc-features">
+          <li><i class="fas fa-check-circle"></i> In-clinic laser whitening</li>
+          <li><i class="fas fa-check-circle"></i> Take-home whitening kits</li>
+          <li><i class="fas fa-check-circle"></i> Safe for sensitive teeth</li>
+          <li><i class="fas fa-check-circle"></i> Long-lasting results (1–2 years)</li>
+        </ul>
+      </div>
+      <div class="price-table">
+        <div class="price-table-header"><i class="fas fa-smile"></i> Whitening Pricing</div>
+        <div class="price-row"><span>Basic Polish &amp; Clean</span><span class="price">₹800 – ₹1,500</span></div>
+        <div class="price-row"><span>Take-Home Whitening Kit</span><span class="price">₹2,500 – ₹4,000</span></div>
+        <div class="price-row highlight"><span>In-Clinic Laser Whitening</span><span class="price">₹6,000 – ₹10,000</span></div>
+        <div class="price-row"><span>Zoom Whitening (Full)</span><span class="price">₹8,000 – ₹12,000</span></div>
+        <div class="price-note"><i class="fas fa-info-circle"></i> Results vary by natural tooth shade. Free shade assessment.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── 3. Dental Implants ── -->
+  <section class="svc-section" id="implants">
+    <div class="svc-label reveal"><i class="fas fa-teeth"></i> Dental Implants</div>
+    <div class="svc-layout reveal">
+      <div class="svc-info">
+        <h2>Dental <span class="gradient-text">Implants</span></h2>
+        <p>Permanent, natural-looking tooth replacements. Titanium implants fused to your jawbone for a lifetime of confident smiling and comfortable chewing.</p>
+        <ul class="svc-features">
+          <li><i class="fas fa-check-circle"></i> Titanium &amp; zirconia implants</li>
+          <li><i class="fas fa-check-circle"></i> Looks &amp; feels like natural teeth</li>
+          <li><i class="fas fa-check-circle"></i> Preserves jawbone structure</li>
+          <li><i class="fas fa-check-circle"></i> Lifetime durability with care</li>
+        </ul>
+      </div>
+      <div class="price-table">
+        <div class="price-table-header"><i class="fas fa-teeth"></i> Implant Pricing</div>
+        <div class="price-row"><span>Single Implant (Titanium)</span><span class="price">₹18,000 – ₹25,000</span></div>
+        <div class="price-row highlight"><span>Single Implant + Crown</span><span class="price">₹25,000 – ₹35,000</span></div>
+        <div class="price-row"><span>Implant-Supported Bridge</span><span class="price">₹45,000 – ₹70,000</span></div>
+        <div class="price-row"><span>Full Arch (All-on-4)</span><span class="price">₹1,20,000 – ₹1,80,000</span></div>
+        <div class="price-row"><span>Bone Grafting (if needed)</span><span class="price">₹8,000 – ₹15,000</span></div>
+        <div class="price-note"><i class="fas fa-info-circle"></i> EMI options available. Free implant consultation.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── 4. Orthodontics ── -->
+  <section class="svc-section alt" id="ortho">
+    <div class="svc-label reveal"><i class="fas fa-teeth-open"></i> Orthodontics</div>
+    <div class="svc-layout reverse reveal">
+      <div class="svc-info">
+        <h2><span class="gradient-text">Orthodontics</span></h2>
+        <p>Braces &amp; clear aligners for perfectly aligned teeth. We offer traditional metal braces, ceramic braces, and invisible aligners for all ages.</p>
+        <ul class="svc-features">
+          <li><i class="fas fa-check-circle"></i> Metal, ceramic &amp; lingual braces</li>
+          <li><i class="fas fa-check-circle"></i> Clear aligners (Invisalign-style)</li>
+          <li><i class="fas fa-check-circle"></i> Treatment for kids &amp; adults</li>
+          <li><i class="fas fa-check-circle"></i> Regular follow-up included</li>
+        </ul>
+      </div>
+      <div class="price-table">
+        <div class="price-table-header"><i class="fas fa-teeth-open"></i> Orthodontics Pricing</div>
+        <div class="price-row"><span>Metal Braces (Full)</span><span class="price">₹18,000 – ₹30,000</span></div>
+        <div class="price-row"><span>Ceramic Braces (Full)</span><span class="price">₹25,000 – ₹40,000</span></div>
+        <div class="price-row highlight"><span>Clear Aligners (Full Course)</span><span class="price">₹40,000 – ₹80,000</span></div>
+        <div class="price-row"><span>Retainers (per arch)</span><span class="price">₹2,000 – ₹4,000</span></div>
+        <div class="price-row"><span>Consultation &amp; X-rays</span><span class="price">₹500 – ₹1,000</span></div>
+        <div class="price-note"><i class="fas fa-info-circle"></i> Treatment duration 12–24 months. Monthly adjustments included.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── 5. Laser Gum Therapy ── -->
+  <section class="svc-section" id="laser">
+    <div class="svc-label reveal"><i class="fas fa-wave-square"></i> Laser Gum Therapy</div>
+    <div class="svc-layout reveal">
+      <div class="svc-info">
+        <h2>Laser Gum <span class="gradient-text">Therapy</span></h2>
+        <p>Advanced laser treatment for healthy gums with precision and minimal discomfort. Dr. Sindhu specializes in laser-assisted gum procedures for outstanding results.</p>
+        <ul class="svc-features">
+          <li><i class="fas fa-check-circle"></i> Minimally invasive procedure</li>
+          <li><i class="fas fa-check-circle"></i> Faster healing time</li>
+          <li><i class="fas fa-check-circle"></i> Treats gum disease effectively</li>
+          <li><i class="fas fa-check-circle"></i> Precise, comfortable treatment</li>
+        </ul>
+      </div>
+      <div class="price-table">
+        <div class="price-table-header"><i class="fas fa-wave-square"></i> Laser Therapy Pricing</div>
+        <div class="price-row highlight"><span>Laser Gum Treatment (per quadrant)</span><span class="price">₹3,000 – ₹6,000</span></div>
+        <div class="price-row"><span>Full Mouth Laser Treatment</span><span class="price">₹10,000 – ₹20,000</span></div>
+        <div class="price-row"><span>Laser Teeth Whitening</span><span class="price">₹6,000 – ₹10,000</span></div>
+        <div class="price-row"><span>Laser Frenectomy</span><span class="price">₹3,000 – ₹5,000</span></div>
+        <div class="price-note"><i class="fas fa-info-circle"></i> Consultation required before laser procedures.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── 6. Preventive Care ── -->
+  <section class="svc-section alt" id="preventive">
+    <div class="svc-label reveal"><i class="fas fa-shield-alt"></i> Preventive Care</div>
+    <div class="svc-layout reverse reveal">
+      <div class="svc-info">
+        <h2>Preventive <span class="gradient-text">Care</span></h2>
+        <p>Scaling, cleaning &amp; checkups to keep your smile healthy. Prevention is always better than cure — our routine care plans keep dental problems away.</p>
+        <ul class="svc-features">
+          <li><i class="fas fa-check-circle"></i> Ultrasonic scaling &amp; polishing</li>
+          <li><i class="fas fa-check-circle"></i> Fluoride treatment</li>
+          <li><i class="fas fa-check-circle"></i> Pit &amp; fissure sealants</li>
+          <li><i class="fas fa-check-circle"></i> Full oral health checkup</li>
+        </ul>
+      </div>
+      <div class="price-table">
+        <div class="price-table-header"><i class="fas fa-shield-alt"></i> Preventive Pricing</div>
+        <div class="price-row highlight"><span>Scaling &amp; Polishing</span><span class="price">₹800 – ₹1,500</span></div>
+        <div class="price-row"><span>Fluoride Treatment</span><span class="price">₹500 – ₹800</span></div>
+        <div class="price-row"><span>Pit &amp; Fissure Sealants (per tooth)</span><span class="price">₹400 – ₹700</span></div>
+        <div class="price-row"><span>Full Mouth Checkup + X-ray</span><span class="price">₹300 – ₹600</span></div>
+        <div class="price-row"><span>Annual Care Package</span><span class="price">₹2,500 – ₹4,000</span></div>
+        <div class="price-note"><i class="fas fa-info-circle"></i> Recommended every 6 months for optimal oral health.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── 7. Pediatric Dentistry ── -->
+  <section class="svc-section" id="pediatric">
+    <div class="svc-label reveal"><i class="fas fa-child"></i> Pediatric Dentistry</div>
+    <div class="svc-layout reveal">
+      <div class="svc-info">
+        <h2>Pediatric <span class="gradient-text">Dentistry</span></h2>
+        <p>Gentle, fun dental care designed for children. We create a friendly, stress-free environment so kids actually look forward to their dental visits.</p>
+        <ul class="svc-features">
+          <li><i class="fas fa-check-circle"></i> Child-friendly clinic environment</li>
+          <li><i class="fas fa-check-circle"></i> Milk tooth fillings &amp; extractions</li>
+          <li><i class="fas fa-check-circle"></i> Space maintainers</li>
+          <li><i class="fas fa-check-circle"></i> Habit-breaking appliances</li>
+        </ul>
+      </div>
+      <div class="price-table">
+        <div class="price-table-header"><i class="fas fa-child"></i> Pediatric Pricing</div>
+        <div class="price-row highlight"><span>Child Checkup &amp; Consultation</span><span class="price">₹200 – ₹400</span></div>
+        <div class="price-row"><span>Milk Tooth Filling</span><span class="price">₹500 – ₹1,200</span></div>
+        <div class="price-row"><span>Milk Tooth Extraction</span><span class="price">₹300 – ₹700</span></div>
+        <div class="price-row"><span>Fluoride Treatment (Child)</span><span class="price">₹400 – ₹600</span></div>
+        <div class="price-row"><span>Space Maintainer</span><span class="price">₹2,000 – ₹4,000</span></div>
+        <div class="price-note"><i class="fas fa-info-circle"></i> Gentle approach for ages 2–16. Parents welcome in treatment room.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Banner -->
+  <section class="svc-cta reveal">
+    <div class="svc-cta-inner">
+      <h2>Ready to Book Your <span class="gradient-text">Appointment?</span></h2>
+      <p>Call us or visit the clinic. Walk-ins welcome during working hours.</p>
+      <div class="hero-btns" style="justify-content:center;">
+        <a href="https://wa.me/918985060800" target="_blank" class="btn-primary"><i class="fab fa-whatsapp"></i> WhatsApp Us</a>
+        <a href="index.html" class="btn-outline">Back to Home</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-logo"><i class="fas fa-tooth"></i> Isha Dental Clinic</div>
+      <p>© 2025 Isha Dental Clinic · Dr. Sindhu · Hyderabad</p>
+      <div class="footer-links">
+        <a href="https://wa.me/918985060800" target="_blank"><i class="fab fa-whatsapp"></i></a>
+        <a href="contact.html"><i class="fas fa-map-marker-alt"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="script.js"></script>
+  <div class="chatbot-bubble" id="chatbot-bubble" onclick="toggleChat()"><i class="fas fa-comment-dots" id="chat-open-icon"></i><span class="chat-bubble-label">Chat with us</span><i class="fas fa-times" id="chat-close-icon"></i><span class="chat-notif hidden">1</span></div>
+  <div class="chatbot-window" id="chatbot-window"><div class="chat-header"><div class="chat-header-left"><div class="chat-avatar"><img src="photos/doctor sindhu.jpg" alt="Dr. Sindhu" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';"/><div class="chat-avatar-fallback"><i class="fas fa-user-md"></i></div></div><div><strong>Isha Dental Assistant</strong><span><span class="online-dot"></span> Online now</span></div></div><div style="display:flex;align-items:center;gap:0.5rem;"><button class="chat-voice-btn" id="voice-btn" title="Voice Assistant" onclick="toggleVoice()"><i class="fas fa-microphone"></i></button><button class="chat-close-btn" onclick="toggleChat()"><i class="fas fa-times"></i></button></div></div><div class="voice-wave" id="voice-wave"><span></span><span></span><span></span><span></span><span></span><span class="voice-wave-label">Listening...</span></div><div class="chat-messages" id="chat-messages"></div><div class="chat-text-row" id="chat-text-row"><input type="text" id="chat-text-input" placeholder="Type your message..." autocomplete="off"/><button onclick="submitTextInput()"><i class="fas fa-paper-plane"></i></button></div><div class="chat-input-row" id="chat-input-row"><input type="tel" id="chat-phone-input" placeholder="Enter your 10-digit number..." maxlength="10"/><button class="chat-voice-btn" id="voice-phone-btn" title="Speak your number" onclick="toggleVoicePhone()"><i class="fas fa-microphone"></i></button><button onclick="submitPhone()"><i class="fas fa-paper-plane"></i></button></div></div>
+  <script src="chatbot.js"></script>
+</body>
+</html>

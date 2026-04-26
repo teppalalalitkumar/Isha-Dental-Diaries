@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Book Appointment | Isha Dental Diaries</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="stylesheet" href="pages.css"/>
+  <link rel="stylesheet" href="appointment.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&family=Playfair+Display:wght@700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <link rel="stylesheet" href="chatbot.css"/>
+</head>
+<body>
+  <canvas id="bg-canvas"></canvas>
+  <div class="particles" id="particles"></div>
+
+  <nav id="navbar">
+    <div class="nav-logo">
+      <span class="logo-icon"><i class="fas fa-tooth"></i></span>
+      <span>Isha <strong>Dental Diaries</strong></span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="reviews.html">Reviews</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <a href="appointment.html" class="nav-cta active-cta"><i class="fas fa-calendar-plus"></i> Book Now</a>
+    <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="page-hero appt-hero">
+    <div class="page-hero-content reveal">
+      <span class="section-tag">Easy Booking</span>
+      <h1>Book Your <span class="gradient-text">Appointment</span></h1>
+      <p>Fill in the form below and we'll confirm your slot within 2 hours.</p>
+    </div>
+    <div class="appt-hero-info reveal">
+      <div class="appt-info-pill"><i class="fas fa-clock"></i> Mon–Sat: 10am – 9pm</div>
+      <div class="appt-info-pill"><i class="fas fa-clock"></i> Sun: 10:30am – 1pm</div>
+      <div class="appt-info-pill"><i class="fas fa-map-marker-alt"></i> Bandlaguda Jagir, Hyderabad</div>
+    </div>
+  </section>
+
+  <!-- Main Content -->
+  <section class="appt-section">
+    <div class="appt-layout">
+
+      <!-- Left: Form -->
+      <div class="appt-form-wrap reveal">
+        <div class="steps">
+          <div class="step active" id="step-ind-1"><div class="step-circle">1</div><span>Your Info</span></div>
+          <div class="step-line"></div>
+          <div class="step" id="step-ind-2"><div class="step-circle">2</div><span>Service</span></div>
+          <div class="step-line"></div>
+          <div class="step" id="step-ind-3"><div class="step-circle">3</div><span>Date &amp; Time</span></div>
+        </div>
+
+        <form id="appt-form" novalidate>
+
+          <!-- Step 1 -->
+          <div class="form-step" id="form-step-1">
+            <h3 class="step-title"><i class="fas fa-user"></i> Personal Information</h3>
+            <div class="form-row">
+              <div class="form-group">
+                <label>Full Name <span class="req">*</span></label>
+                <input type="text" id="name" placeholder="e.g. Rahul Sharma" required/>
+                <span class="field-err" id="err-name"></span>
+              </div>
+              <div class="form-group">
+                <label>Age <span class="req">*</span></label>
+                <input type="number" id="age" placeholder="e.g. 28" min="1" max="120" required/>
+                <span class="field-err" id="err-age"></span>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label>Phone Number <span class="req">*</span></label>
+                <input type="tel" id="phone" placeholder="10-digit mobile number" required/>
+                <span class="field-err" id="err-phone"></span>
+              </div>
+              <div class="form-group">
+                <label>Email Address</label>
+                <input type="email" id="email" placeholder="Optional"/>
+              </div>
+            </div>
+            <div class="form-group">
+              <label>Patient Type <span class="req">*</span></label>
+              <div class="radio-group">
+                <label class="radio-opt"><input type="radio" name="patient-type" value="New Patient" checked/><span>New Patient</span></label>
+                <label class="radio-opt"><input type="radio" name="patient-type" value="Returning Patient"/><span>Returning Patient</span></label>
+                <label class="radio-opt"><input type="radio" name="patient-type" value="Child (Under 16)"/><span>Child (Under 16)</span></label>
+              </div>
+            </div>
+            <button type="button" class="btn-primary step-next" onclick="goStep(2)">Next <i class="fas fa-arrow-right"></i></button>
+          </div>
+
+          <!-- Step 2 -->
+          <div class="form-step hidden" id="form-step-2">
+            <h3 class="step-title"><i class="fas fa-tooth"></i> Select Service</h3>
+            <div class="service-select-grid">
+              <div class="svc-opt" data-value="Root Canal Treatment" onclick="selectService(this)"><i class="fas fa-tooth"></i><span>Root Canal Treatment</span></div>
+              <div class="svc-opt" data-value="Teeth Whitening" onclick="selectService(this)"><i class="fas fa-smile"></i><span>Teeth Whitening</span></div>
+              <div class="svc-opt" data-value="Dental Implants" onclick="selectService(this)"><i class="fas fa-teeth"></i><span>Dental Implants</span></div>
+              <div class="svc-opt" data-value="Orthodontics" onclick="selectService(this)"><i class="fas fa-teeth-open"></i><span>Orthodontics</span></div>
+              <div class="svc-opt" data-value="Laser Gum Therapy" onclick="selectService(this)"><i class="fas fa-wave-square"></i><span>Laser Gum Therapy</span></div>
+              <div class="svc-opt" data-value="Preventive Care" onclick="selectService(this)"><i class="fas fa-shield-alt"></i><span>Preventive Care</span></div>
+              <div class="svc-opt" data-value="Pediatric Dentistry" onclick="selectService(this)"><i class="fas fa-child"></i><span>Pediatric Dentistry</span></div>
+              <div class="svc-opt" data-value="General Checkup" onclick="selectService(this)"><i class="fas fa-stethoscope"></i><span>General Checkup</span></div>
+            </div>
+            <span class="field-err" id="err-service"></span>
+            <div class="form-group" style="margin-top:1.2rem;">
+              <label>Describe Your Concern (Optional)</label>
+              <textarea id="concern" placeholder="Any pain, sensitivity, or specific issue..." rows="3"></textarea>
+            </div>
+            <div class="step-btns">
+              <button type="button" class="btn-outline" onclick="goStep(1)"><i class="fas fa-arrow-left"></i> Back</button>
+              <button type="button" class="btn-primary" onclick="goStep(3)">Next <i class="fas fa-arrow-right"></i></button>
+            </div>
+          </div>
+
+          <!-- Step 3 -->
+          <div class="form-step hidden" id="form-step-3">
+            <h3 class="step-title"><i class="fas fa-calendar-alt"></i> Choose Date &amp; Time</h3>
+            <div class="form-row">
+              <div class="form-group">
+                <label>Preferred Date <span class="req">*</span></label>
+                <input type="date" id="appt-date" required/>
+                <span class="field-err" id="err-date"></span>
+              </div>
+              <div class="form-group">
+                <label>Preferred Time <span class="req">*</span></label>
+                <select id="appt-time" required>
+                  <option value="" disabled selected>Select a time slot</option>
+                  <option>10:00 AM</option>
+                  <option>10:30 AM</option>
+                  <option>11:00 AM</option>
+                  <option>11:30 AM</option>
+                  <option>12:00 PM</option>
+                  <option>12:30 PM</option>
+                  <option>1:00 PM</option>
+                  <option>2:00 PM</option>
+                  <option>2:30 PM</option>
+                  <option>3:00 PM</option>
+                  <option>3:30 PM</option>
+                  <option>4:00 PM</option>
+                  <option>4:30 PM</option>
+                  <option>5:00 PM</option>
+                  <option>5:30 PM</option>
+                  <option>6:00 PM</option>
+                  <option>6:30 PM</option>
+                  <option>7:00 PM</option>
+                  <option>7:30 PM</option>
+                  <option>8:00 PM</option>
+                  <option>8:30 PM</option>
+                </select>
+                <span class="field-err" id="err-time"></span>
+              </div>
+            </div>
+
+            <div class="appt-summary" id="appt-summary">
+              <h4><i class="fas fa-clipboard-list"></i> Appointment Summary</h4>
+              <div class="summary-row"><span>Name</span><strong id="sum-name">—</strong></div>
+              <div class="summary-row"><span>Phone</span><strong id="sum-phone">—</strong></div>
+              <div class="summary-row"><span>Service</span><strong id="sum-service">—</strong></div>
+              <div class="summary-row"><span>Date</span><strong id="sum-date">—</strong></div>
+              <div class="summary-row"><span>Time</span><strong id="sum-time">—</strong></div>
+            </div>
+
+            <div class="step-btns">
+              <button type="button" class="btn-outline" onclick="goStep(2)"><i class="fas fa-arrow-left"></i> Back</button>
+              <button type="submit" class="btn-primary btn-confirm"><i class="fas fa-check-circle"></i> Confirm Appointment</button>
+            </div>
+          </div>
+
+          <!-- Success -->
+          <div class="form-step hidden" id="form-step-success">
+            <div class="success-wrap">
+              <div class="success-icon"><i class="fas fa-check-circle"></i></div>
+              <h3>Appointment <span class="gradient-text">Confirmed!</span></h3>
+              <p>Thank you! We have received your appointment request. Our team will call you at <strong id="confirm-phone"></strong> to confirm your slot.</p>
+              <div class="success-detail" id="success-detail"></div>
+              <div class="hero-btns" style="justify-content:center;margin-top:2rem;">
+                <a href="index.html" class="btn-primary"><i class="fas fa-home"></i> Back to Home</a>
+                <button type="button" class="btn-outline" onclick="resetForm()"><i class="fas fa-redo"></i> New Booking</button>
+              </div>
+            </div>
+          </div>
+
+        </form>
+      </div>
+
+      <!-- Right: Info Panel -->
+      <div class="appt-info-panel reveal">
+        <div class="info-panel-card">
+          <div class="info-panel-header">
+            <div class="doctor-photo-frame" style="width:90px;height:100px;border-radius:16px;margin:0 auto 1rem;">
+              <img src="photos/doctor.jpg" alt="Dr. Sindhu" class="doctor-photo" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';"/>
+              <div class="doctor-photo-fallback"><i class="fas fa-user-md"></i></div>
+            </div>
+            <h4>Dr. Sindhu</h4>
+            <p>Isha Dental Diaries</p>
+            <div class="stars" style="color:#ffd700;font-size:1rem;">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <span style="color:var(--text-muted);font-size:0.78rem;">5.0 &middot; 41 Reviews</span>
+          </div>
+          <div class="info-panel-body">
+            <div class="info-item"><i class="fas fa-map-marker-alt"></i><span>3-55, Kismatpur Rd, Bandlaguda Jagir,<br/>Hyderabad, Telangana 500086</span></div>
+            <div class="info-item"><i class="fab fa-whatsapp"></i><a href="https://wa.me/918985060800" target="_blank">+91 89850 60800</a></div>
+            <div class="info-item"><i class="fas fa-clock"></i><span>Mon–Sat: 10:00 AM – 9:00 PM<br/>Sun: 10:30 AM – 1:00 PM</span></div>
+          </div>
+          <div class="info-panel-tags">
+            <span><i class="fas fa-wave-square"></i> Laser Specialist</span>
+            <span><i class="fas fa-shield-alt"></i> Hygiene Standards</span>
+          </div>
+        </div>
+
+        <div class="info-tips">
+          <h4><i class="fas fa-lightbulb"></i> Before Your Visit</h4>
+          <ul>
+            <li><i class="fas fa-check"></i> Arrive 10 minutes early</li>
+            <li><i class="fas fa-check"></i> Bring any previous dental records</li>
+            <li><i class="fas fa-check"></i> Inform us of any medications</li>
+            <li><i class="fas fa-check"></i> Avoid eating 1 hour before RCT</li>
+            <li><i class="fas fa-check"></i> Walk-ins also welcome</li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-logo"><i class="fas fa-tooth"></i> Isha Dental Diaries</div>
+      <p>&copy; 2025 Isha Dental Diaries &middot; Dr. Sindhu &middot; Hyderabad</p>
+      <div class="footer-links">
+        <a href="https://wa.me/918985060800" target="_blank"><i class="fab fa-whatsapp"></i></a>
+        <a href="contact.html"><i class="fas fa-map-marker-alt"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="script.js"></script>
+  <script src="appointment.js"></script>
+  <div class="chatbot-bubble" id="chatbot-bubble" onclick="toggleChat()"><i class="fas fa-comment-dots" id="chat-open-icon"></i><span class="chat-bubble-label">Chat with us</span><i class="fas fa-times" id="chat-close-icon"></i><span class="chat-notif hidden">1</span></div>
+  <div class="chatbot-window" id="chatbot-window"><div class="chat-header"><div class="chat-header-left"><div class="chat-avatar"><img src="photos/doctor.jpg" alt="Dr. Sindhu" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';"/><div class="chat-avatar-fallback"><i class="fas fa-user-md"></i></div></div><div><strong>Isha Dental Assistant</strong><span><span class="online-dot"></span> Online now</span></div></div><div style="display:flex;align-items:center;gap:0.5rem;"><button class="chat-voice-btn" id="voice-btn" title="Voice Assistant" onclick="toggleVoice()"><i class="fas fa-microphone"></i></button><button class="chat-close-btn" onclick="toggleChat()"><i class="fas fa-times"></i></button></div></div><div class="voice-wave" id="voice-wave"><span></span><span></span><span></span><span></span><span></span><span class="voice-wave-label">Listening...</span></div><div class="chat-messages" id="chat-messages"></div><div class="chat-text-row" id="chat-text-row"><input type="text" id="chat-text-input" placeholder="Type your message..." autocomplete="off"/><button onclick="submitTextInput()"><i class="fas fa-paper-plane"></i></button></div><div class="chat-input-row" id="chat-input-row"><input type="tel" id="chat-phone-input" placeholder="Enter your 10-digit number..." maxlength="10"/><button class="chat-voice-btn" id="voice-phone-btn" title="Speak your number" onclick="toggleVoicePhone()"><i class="fas fa-microphone"></i></button><button onclick="submitPhone()"><i class="fas fa-paper-plane"></i></button></div></div>
+  <script src="chatbot.js"></script>
+</body>
+</html>

@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Gallery | Isha Dental Diaries</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="stylesheet" href="pages.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&family=Playfair+Display:wght@700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <link rel="stylesheet" href="chatbot.css"/>
+  <style>
+    .gallery-section { padding: 4rem 2rem 6rem; max-width: 1200px; margin: 0 auto; }
+    .gallery-grid { columns: 3; column-gap: 1.2rem; }
+    @media (max-width: 900px) { .gallery-grid { columns: 2; } }
+    @media (max-width: 540px) { .gallery-grid { columns: 1; } }
+    .gallery-item { break-inside: avoid; margin-bottom: 1.2rem; border-radius: 16px; overflow: hidden; position: relative; cursor: pointer; background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.08); transition: transform 0.3s ease, box-shadow 0.3s ease; }
+    .gallery-item:hover { transform: translateY(-4px) scale(1.01); box-shadow: 0 12px 40px rgba(0, 212, 255, 0.2); }
+    .gallery-item img { width: 100%; display: block; border-radius: 16px; transition: transform 0.4s ease; }
+    .gallery-item:hover img { transform: scale(1.04); }
+    .gallery-overlay { position: absolute; inset: 0; background: linear-gradient(to top, rgba(0,0,0,0.55) 0%, transparent 60%); border-radius: 16px; opacity: 0; transition: opacity 0.3s ease; display: flex; align-items: flex-end; padding: 1rem; }
+    .gallery-item:hover .gallery-overlay { opacity: 1; }
+    .gallery-overlay i { color: #fff; font-size: 1.4rem; margin-left: auto; background: rgba(0,212,255,0.25); border-radius: 50%; width: 38px; height: 38px; display: flex; align-items: center; justify-content: center; backdrop-filter: blur(6px); }
+    .lightbox { display: none; position: fixed; inset: 0; z-index: 9999; background: rgba(0,0,0,0.92); backdrop-filter: blur(10px); align-items: center; justify-content: center; padding: 1.5rem; }
+    .lightbox.open { display: flex; }
+    .lightbox-inner { position: relative; max-width: 900px; width: 100%; animation: lbIn 0.25s ease; }
+    @keyframes lbIn { from { opacity: 0; transform: scale(0.93); } to { opacity: 1; transform: scale(1); } }
+    .lightbox-inner img { width: 100%; border-radius: 16px; box-shadow: 0 20px 60px rgba(0,0,0,0.6); display: block; }
+    .lb-close { position: absolute; top: -14px; right: -14px; background: var(--primary, #00d4ff); border: none; border-radius: 50%; width: 38px; height: 38px; color: #000; font-size: 1.1rem; cursor: pointer; display: flex; align-items: center; justify-content: center; transition: background 0.2s; }
+    .lb-close:hover { background: #fff; }
+    .lb-nav { position: absolute; top: 50%; transform: translateY(-50%); background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.15); backdrop-filter: blur(6px); border-radius: 50%; width: 44px; height: 44px; color: #fff; font-size: 1.1rem; cursor: pointer; display: flex; align-items: center; justify-content: center; transition: background 0.2s; }
+    .lb-nav:hover { background: rgba(0,212,255,0.3); }
+    .lb-prev { left: -56px; } .lb-next { right: -56px; }
+    @media (max-width: 700px) { .lb-prev { left: 6px; } .lb-next { right: 6px; } }
+    .lb-counter { text-align: center; color: rgba(255,255,255,0.5); font-size: 0.82rem; margin-top: 0.8rem; letter-spacing: 0.05em; }
+  </style>
+</head>
+<body>
+  <canvas id="bg-canvas"></canvas>
+  <div class="particles" id="particles"></div>
+
+  <nav id="navbar">
+    <div class="nav-logo">
+      <span class="logo-icon"><i class="fas fa-tooth"></i></span>
+      <span>Isha <strong>Dental Diaries</strong></span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="reviews.html">Reviews</a></li>
+      <li><a href="gallery.html" class="active">Gallery</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <a href="appointment.html" class="nav-cta"><i class="fas fa-calendar-plus"></i> Book Now</a>
+    <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+  </nav>
+
+  <section class="page-hero">
+    <div class="page-hero-content reveal">
+      <span class="section-tag">Our Clinic</span>
+      <h1>Photo <span class="gradient-text">Gallery</span></h1>
+      <p>A glimpse into Isha Dental Diaries — our space, our team, our smiles.</p>
+    </div>
+  </section>
+
+  <section class="gallery-section">
+    <div class="section-header reveal" style="margin-bottom:2.5rem;">
+      <span class="section-tag">Inside the Clinic</span>
+      <h2>Our <span class="gradient-text">Space</span></h2>
+    </div>
+    <div class="gallery-grid" id="gallery-grid">
+      <div class="gallery-item reveal" style="--delay:0.1s" data-index="0"><img src="photos/photo1.jpg" alt="Isha Dental Diaries"/><div class="gallery-overlay"><i class="fas fa-expand"></i></div></div>
+      <div class="gallery-item reveal" style="--delay:0.15s" data-index="1"><img src="photos/photo2.jpg" alt="Isha Dental Diaries"/><div class="gallery-overlay"><i class="fas fa-expand"></i></div></div>
+      <div class="gallery-item reveal" style="--delay:0.2s" data-index="2"><img src="photos/photo3.jpeg" alt="Isha Dental Diaries"/><div class="gallery-overlay"><i class="fas fa-expand"></i></div></div>
+      <div class="gallery-item reveal" style="--delay:0.25s" data-index="3"><img src="photos/photo4.jpeg" alt="Isha Dental Diaries"/><div class="gallery-overlay"><i class="fas fa-expand"></i></div></div>
+      <div class="gallery-item reveal" style="--delay:0.3s" data-index="4"><img src="photos/photo5.jpeg" alt="Isha Dental Diaries"/><div class="gallery-overlay"><i class="fas fa-expand"></i></div></div>
+    </div>
+  </section>
+
+  <section class="page-cta reveal">
+    <h2>Like What You <span class="gradient-text">See?</span></h2>
+    <p>Visit us in person or book an appointment today.</p>
+    <div class="hero-btns" style="justify-content:center;">
+      <a href="appointment.html" class="btn-primary"><i class="fas fa-calendar-plus"></i> Book Appointment</a>
+      <a href="contact.html" class="btn-outline"><i class="fas fa-map-marker-alt"></i> Get Directions</a>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-logo"><i class="fas fa-tooth"></i> Isha Dental Diaries</div>
+      <p>&copy; 2025 Isha Dental Diaries &middot; Dr. Sindhu &middot; Hyderabad</p>
+      <div class="footer-links">
+        <a href="https://wa.me/918985060800" target="_blank"><i class="fab fa-whatsapp"></i></a>
+        <a href="contact.html"><i class="fas fa-map-marker-alt"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="lightbox" id="lightbox">
+    <div class="lightbox-inner">
+      <button class="lb-close" id="lb-close"><i class="fas fa-times"></i></button>
+      <button class="lb-nav lb-prev" id="lb-prev"><i class="fas fa-chevron-left"></i></button>
+      <button class="lb-nav lb-next" id="lb-next"><i class="fas fa-chevron-right"></i></button>
+      <img id="lb-img" src="" alt=""/>
+      <div class="lb-counter" id="lb-counter"></div>
+    </div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="script.js"></script>
+  <script>
+    const items = Array.from(document.querySelectorAll('.gallery-item'));
+    const images = items.map(el => ({ src: el.querySelector('img').src, alt: el.querySelector('img').alt }));
+    let current = 0;
+    const lightbox = document.getElementById('lightbox');
+    const lbImg = document.getElementById('lb-img');
+    const lbCount = document.getElementById('lb-counter');
+    function openLightbox(idx) { current = idx; lbImg.src = images[current].src; lbImg.alt = images[current].alt; lbCount.textContent = `${current + 1} / ${images.length}`; lightbox.classList.add('open'); document.body.style.overflow = 'hidden'; }
+    function closeLightbox() { lightbox.classList.remove('open'); document.body.style.overflow = ''; }
+    function navigate(dir) { current = (current + dir + images.length) % images.length; lbImg.src = images[current].src; lbImg.alt = images[current].alt; lbCount.textContent = `${current + 1} / ${images.length}`; }
+    items.forEach((el, i) => el.addEventListener('click', () => openLightbox(i)));
+    document.getElementById('lb-close').addEventListener('click', closeLightbox);
+    document.getElementById('lb-prev').addEventListener('click', () => navigate(-1));
+    document.getElementById('lb-next').addEventListener('click', () => navigate(1));
+    lightbox.addEventListener('click', e => { if (e.target === lightbox) closeLightbox(); });
+    document.addEventListener('keydown', e => { if (!lightbox.classList.contains('open')) return; if (e.key === 'Escape') closeLightbox(); if (e.key === 'ArrowLeft') navigate(-1); if (e.key === 'ArrowRight') navigate(1); });
+  </script>
+
+  <div class="chatbot-bubble" id="chatbot-bubble" onclick="toggleChat()"><i class="fas fa-comment-dots" id="chat-open-icon"></i><span class="chat-bubble-label">Chat with us</span><i class="fas fa-times" id="chat-close-icon"></i><span class="chat-notif hidden">1</span></div>
+  <div class="chatbot-window" id="chatbot-window"><div class="chat-header"><div class="chat-header-left"><div class="chat-avatar"><img src="photos/doctor.jpg" alt="Dr. Sindhu" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';"/><div class="chat-avatar-fallback"><i class="fas fa-user-md"></i></div></div><div><strong>Isha Dental Assistant</strong><span><span class="online-dot"></span> Online now</span></div></div><div style="display:flex;align-items:center;gap:0.5rem;"><button class="chat-voice-btn" id="voice-btn" title="Voice Assistant" onclick="toggleVoice()"><i class="fas fa-microphone"></i></button><button class="chat-close-btn" onclick="toggleChat()"><i class="fas fa-times"></i></button></div></div><div class="voice-wave" id="voice-wave"><span></span><span></span><span></span><span></span><span></span><span class="voice-wave-label">Listening...</span></div><div class="chat-messages" id="chat-messages"></div><div class="chat-text-row" id="chat-text-row"><input type="text" id="chat-text-input" placeholder="Type your message..." autocomplete="off"/><button onclick="submitTextInput()"><i class="fas fa-paper-plane"></i></button></div><div class="chat-input-row" id="chat-input-row"><input type="tel" id="chat-phone-input" placeholder="Enter your 10-digit number..." maxlength="10"/><button class="chat-voice-btn" id="voice-phone-btn" title="Speak your number" onclick="toggleVoicePhone()"><i class="fas fa-microphone"></i></button><button onclick="submitPhone()"><i class="fas fa-paper-plane"></i></button></div></div>
+  <script src="chatbot.js"></script>
+</body>
+</html>

@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>About | Isha Dental Diaries</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="stylesheet" href="pages.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&family=Playfair+Display:wght@700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <link rel="stylesheet" href="chatbot.css"/>
+</head>
+<body>
+  <canvas id="bg-canvas"></canvas>
+  <div class="particles" id="particles"></div>
+
+  <nav id="navbar">
+    <div class="nav-logo">
+      <span class="logo-icon"><i class="fas fa-tooth"></i></span>
+      <span>Isha <strong>Dental Diaries</strong></span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="about.html" class="active">About</a></li>
+      <li><a href="reviews.html">Reviews</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <a href="appointment.html" class="nav-cta"><i class="fas fa-calendar-plus"></i> Book Now</a>
+    <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="page-hero">
+    <div class="page-hero-content reveal">
+      <span class="section-tag">Our Story</span>
+      <h1>About <span class="gradient-text">Dr. Sindhu</span></h1>
+      <p>Passionate, experienced, and dedicated to your smile.</p>
+    </div>
+  </section>
+
+  <!-- Doctor Profile -->
+  <section class="about-profile">
+    <div class="about-photo-col reveal">
+      <div class="doctor-photo-wrap">
+        <div class="ring ring1"></div>
+        <div class="ring ring2"></div>
+        <div class="doctor-photo-frame">
+          <img src="photos/doctor.jpg" alt="Dr. Sindhu" class="doctor-photo" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';"/>
+          <div class="doctor-photo-fallback"><i class="fas fa-user-md"></i></div>
+        </div>
+        <div class="doctor-badge"><i class="fas fa-star"></i> 5.0 &middot; 41 Reviews</div>
+      </div>
+    </div>
+    <div class="about-text-col reveal">
+      <span class="section-tag">Meet the Doctor</span>
+      <h2>Dr. <span class="gradient-text">Sindhu</span></h2>
+      <p class="about-lead">A passionate dental professional dedicated to exceptional oral healthcare at Isha Dental Diaries, Hyderabad.</p>
+      <p>Dr. Sindhu leads her clinic with a commitment to patient comfort, modern techniques, and genuine care. Her warm, professional approach has earned her a perfect 5.0-star rating from over 41 patients.</p>
+      <div class="about-badges">
+        <span><i class="fas fa-star"></i> 5.0 Rated</span>
+        <span><i class="fas fa-calendar-check"></i> 7+ Years Exp.</span>
+        <span><i class="fas fa-laser-pointer"></i> Laser Specialist</span>
+        <span><i class="fas fa-shield-alt"></i> Hygiene Standards</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Values -->
+  <section class="about-values">
+    <div class="section-header reveal">
+      <span class="section-tag">What Drives Us</span>
+      <h2>Our <span class="gradient-text">Values</span></h2>
+    </div>
+    <div class="values-grid">
+      <div class="value-card reveal" style="--delay:0.1s">
+        <div class="value-icon"><i class="fas fa-heart"></i></div>
+        <h3>Patient First</h3>
+        <p>Every decision centered around your comfort, safety, and satisfaction.</p>
+      </div>
+      <div class="value-card reveal" style="--delay:0.2s">
+        <div class="value-icon"><i class="fas fa-microscope"></i></div>
+        <h3>Modern Technology</h3>
+        <p>Latest dental equipment and techniques for precise, painless treatment.</p>
+      </div>
+      <div class="value-card reveal" style="--delay:0.3s">
+        <div class="value-icon"><i class="fas fa-shield-alt"></i></div>
+        <h3>Hygiene Standards</h3>
+        <p>Strict hygiene protocols and sterilized instruments for every patient.</p>
+      </div>
+      <div class="value-card reveal" style="--delay:0.4s">
+        <div class="value-icon"><i class="fas fa-hand-holding-heart"></i></div>
+        <h3>Gentle Care</h3>
+        <p>A calm, friendly environment that makes even anxious patients feel at ease.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Qualifications -->
+  <section class="about-quals">
+    <div class="section-header reveal">
+      <span class="section-tag">Credentials</span>
+      <h2>Education &amp; <span class="gradient-text">Expertise</span></h2>
+    </div>
+    <div class="quals-list">
+      <div class="qual-item reveal" style="--delay:0.1s">
+        <div class="qual-icon"><i class="fas fa-graduation-cap"></i></div>
+        <div><h4>BDS &mdash; Bachelor of Dental Surgery</h4><p>Comprehensive training in all aspects of oral health and dental surgery.</p></div>
+      </div>
+      <div class="qual-item reveal" style="--delay:0.2s">
+        <div class="qual-icon"><i class="fas fa-tooth"></i></div>
+        <div><h4>Advanced Endodontics (RCT)</h4><p>Specialized in rotary endodontics for single-visit, pain-free root canal treatments.</p></div>
+      </div>
+      <div class="qual-item reveal" style="--delay:0.3s">
+        <div class="qual-icon"><i class="fas fa-teeth"></i></div>
+        <div><h4>Implantology Certification</h4><p>Certified in titanium and zirconia implant placement and restoration.</p></div>
+      </div>
+      <div class="qual-item reveal" style="--delay:0.4s">
+        <div class="qual-icon"><i class="fas fa-wave-square"></i></div>
+        <div><h4>Laser Gum Therapy</h4><p>Specialized in laser-assisted gum treatments for precise and comfortable care.</p></div>
+      </div>
+      <div class="qual-item reveal" style="--delay:0.5s">
+        <div class="qual-icon"><i class="fas fa-teeth-open"></i></div>
+        <div><h4>Orthodontics Training</h4><p>Trained in metal braces, ceramic braces, and clear aligner therapy.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats -->
+  <section class="about-stats-section">
+    <div class="about-stats-grid">
+      <div class="about-stat reveal" style="--delay:0.1s">
+        <span class="stat-num" data-target="41">0</span>
+        <span class="stat-label">Happy Patients</span>
+      </div>
+      <div class="about-stat reveal" style="--delay:0.2s">
+        <span class="stat-num" data-target="5.0">0</span>
+        <span class="stat-label">Google Rating</span>
+      </div>
+      <div class="about-stat reveal" style="--delay:0.3s">
+        <span class="stat-num" data-target="7">0</span>
+        <span class="stat-label">Years Experience</span>
+      </div>
+      <div class="about-stat reveal" style="--delay:0.4s">
+        <span class="stat-num" data-target="6">0</span>
+        <span class="stat-label">Specializations</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="page-cta reveal">
+    <h2>Ready to Meet <span class="gradient-text">Dr. Sindhu?</span></h2>
+    <p>Book your appointment today and experience the difference.</p>
+    <div class="hero-btns" style="justify-content:center;">
+      <a href="https://wa.me/918985060800" target="_blank" class="btn-primary"><i class="fab fa-whatsapp"></i> WhatsApp Us</a>
+      <a href="contact.html" class="btn-outline">Get Directions</a>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-logo"><i class="fas fa-tooth"></i> Isha Dental Diaries</div>
+      <p>&copy; 2025 Isha Dental Diaries &middot; Dr. Sindhu &middot; Hyderabad</p>
+      <div class="footer-links">
+        <a href="https://wa.me/918985060800" target="_blank"><i class="fab fa-whatsapp"></i></a>
+        <a href="contact.html"><i class="fas fa-map-marker-alt"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="script.js"></script>
+  <div class="chatbot-bubble" id="chatbot-bubble" onclick="toggleChat()"><i class="fas fa-comment-dots" id="chat-open-icon"></i><span class="chat-bubble-label">Chat with us</span><i class="fas fa-times" id="chat-close-icon"></i><span class="chat-notif hidden">1</span></div>
+  <div class="chatbot-window" id="chatbot-window"><div class="chat-header"><div class="chat-header-left"><div class="chat-avatar"><img src="photos/doctor.jpg" alt="Dr. Sindhu" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';"/><div class="chat-avatar-fallback"><i class="fas fa-user-md"></i></div></div><div><strong>Isha Dental Assistant</strong><span><span class="online-dot"></span> Online now</span></div></div><div style="display:flex;align-items:center;gap:0.5rem;"><button class="chat-voice-btn" id="voice-btn" title="Voice Assistant" onclick="toggleVoice()"><i class="fas fa-microphone"></i></button><button class="chat-close-btn" onclick="toggleChat()"><i class="fas fa-times"></i></button></div></div><div class="voice-wave" id="voice-wave"><span></span><span></span><span></span><span></span><span></span><span class="voice-wave-label">Listening...</span></div><div class="chat-messages" id="chat-messages"></div><div class="chat-text-row" id="chat-text-row"><input type="text" id="chat-text-input" placeholder="Type your message..." autocomplete="off"/><button onclick="submitTextInput()"><i class="fas fa-paper-plane"></i></button></div><div class="chat-input-row" id="chat-input-row"><input type="tel" id="chat-phone-input" placeholder="Enter your 10-digit number..." maxlength="10"/><button class="chat-voice-btn" id="voice-phone-btn" title="Speak your number" onclick="toggleVoicePhone()"><i class="fas fa-microphone"></i></button><button onclick="submitPhone()"><i class="fas fa-paper-plane"></i></button></div></div>
+  <script src="chatbot.js"></script>
+</body>
+</html>

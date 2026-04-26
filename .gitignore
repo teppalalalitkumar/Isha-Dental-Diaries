@@ -1,0 +1,16 @@
+# Dependencies
+node_modules/
+
+# Database
+backend/clinic.db
+
+# Logs
+backend/server.log
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
